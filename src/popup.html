@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>dataLayer Inspector</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <strong>dataLayer Inspector</strong>
+    <span id="count" class="muted"></span>
+  </header>
+  <p id="status" role="status" class="status"></p>
+  <ul id="findings" class="findings"></ul>
+  <h2>Events</h2>
+  <ol id="events" class="events"></ol>
+  <footer>
+    <button id="copy" type="button">Copy as JSON</button>
+    <button id="clear" type="button">Clear</button>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "datalayer-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome (MV3) extension that records every dataLayer and gtag event on a page and flags duplicate or wrong purchase events. Nothing leaves the browser.",
+  "license": "MIT",
+  "author": "Abdullah Al Akhzar <hello@abdullahisactive.com> (https://abdullahisactive.com)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "icons": "node scripts/make-icons.js",
+    "sync": "node scripts/sync.js",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": { "playwright": "1.61.1" }
+}
